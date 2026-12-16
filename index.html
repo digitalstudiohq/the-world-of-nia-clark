@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en-CA" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The World of Nia Clark — Style, Beauty &amp; Inspired Living</title>
+  <meta name="description" content="Step into the world of Nia Clark, an AI virtual creator: fashion, beauty, haircare, self-care, travel and lifestyle inspiration, plus a digital boutique of elegant planners and guides.">
+  <meta name="theme-color" content="#F3EDE4">
+  <meta name="color-scheme" content="light">
+
+  <!-- Social sharing (Open Graph / X). Replace the image file and, once your
+       site is live, you may change these paths to full https:// addresses. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="The World of Nia Clark">
+  <meta property="og:title" content="The World of Nia Clark — Style, Beauty &amp; Inspired Living">
+  <meta property="og:description" content="A luxury digital world of fashion, beauty and inspired living from Nia Clark, an AI virtual creator. Discover the digital boutique.">
+  <meta property="og:image" content="assets/images/branding/social-share.jpg">
+  <meta property="og:image:alt" content="The World of Nia Clark">
+  <meta property="og:locale" content="en_CA">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The World of Nia Clark">
+  <meta name="twitter:description" content="Style, beauty and inspired living from Nia Clark, an AI virtual creator.">
+  <meta name="twitter:image" content="assets/images/branding/social-share.jpg">
+
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&amp;family=Jost:wght@300;400;500&amp;display=swap">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <script>
+    /* Runs before the page paints: decides whether to play the full
+       opening sequence (first visit in this browser session only). */
+    (function (d) {
+      var root = d.documentElement;
+      root.classList.remove('no-js');
+      root.classList.add('js');
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var seen = false;
+      try { seen = sessionStorage.getItem('nia-intro-seen') === '1'; } catch (e) {}
+      if (reduce) root.classList.add('reduced-motion');
+      if (seen || reduce || /^#product\//.test(location.hash)) root.classList.add('intro-skip');
+      /* Safety net: never leave content hidden if a script fails. */
+      setTimeout(function () { root.classList.add('is-ready', 'intro-done'); }, 6000);
+    })(document);
+  </script>
+</head>
+<body>
+
+  <!-- ================= SVG SPRITE (bows, ribbons, icons) ================= -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="bow" viewBox="0 0 160 110">
+        <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M80 44C66 30 34 10 22 24C10 38 40 56 80 44"/>
+          <path d="M80 44C94 30 126 10 138 24C150 38 120 56 80 44"/>
+          <path d="M80 44C62 37 42 28 31 31" opacity=".6"/>
+          <path d="M80 44C98 37 118 28 129 31" opacity=".6"/>
+          <path d="M76 47C70 64 60 84 48 102L56 98L60 105C68 86 76 66 80 50"/>
+          <path d="M84 47C90 64 100 84 112 102L104 98L100 105C92 86 84 66 80 50"/>
+          <path d="M73 41C73 35 87 35 87 41C87 49 73 49 73 41Z" fill="currentColor" fill-opacity=".14"/>
+        </g>
+      </symbol>
+      <symbol id="ribbon-divider" viewBox="0 0 400 40">
+        <g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+          <path d="M0 20H150"/>
+          <path d="M250 20H400"/>
+          <path d="M200 20C190 10 168 6 164 14C160 22 178 26 200 20C222 26 240 22 236 14C232 6 210 10 200 20Z"/>
+          <path d="M198 22C194 28 188 34 182 38M202 22C206 28 212 34 218 38"/>
+        </g>
+      </symbol>
+      <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r=".9" fill="currentColor" stroke="none"/></g></symbol>
+      <symbol id="i-tiktok" viewBox="0 0 24 24"><path fill="currentColor" d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></symbol>
+      <symbol id="i-pinterest" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.64 19.31c-.09-.79-.16-2 .03-2.86l1.18-5.01s-.3-.6-.3-1.49c0-1.4.81-2.44 1.82-2.44.86 0 1.27.64 1.27 1.42 0 .86-.55 2.15-.83 3.35-.24 1 .5 1.82 1.49 1.82 1.79 0 3.17-1.89 3.17-4.62 0-2.41-1.74-4.1-4.21-4.1-2.87 0-4.55 2.15-4.55 4.37 0 .87.33 1.8.75 2.3.08.1.09.19.07.29l-.28 1.14c-.04.18-.15.22-.34.13-1.26-.59-2.05-2.43-2.05-3.91 0-3.18 2.31-6.11 6.67-6.11 3.5 0 6.22 2.5 6.22 5.83 0 3.48-2.19 6.28-5.24 6.28-1.02 0-1.99-.53-2.32-1.16l-.63 2.4c-.23.88-.85 1.98-1.26 2.65A10 10 0 1 0 12 2z"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64z"/></symbol>
+      <symbol id="i-snapchat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" d="M12 2.8c2.9 0 5 2.2 5 5.1v2.3c.5.2 1.1 0 1.7-.2.5-.1.9.4.6.8-.4.6-1.3.9-2 1.2.5 1.6 1.8 3.1 3.6 3.6.3.1.4.6.1.8-.6.4-1.5.5-2.3.7-.2.5-.1 1-.6 1.2-.6.1-1.4-.2-2.2 0-1 .3-1.8 1.5-3.9 1.5s-2.9-1.2-3.9-1.5c-.8-.2-1.6.1-2.2 0-.5-.2-.4-.7-.6-1.2-.8-.2-1.7-.3-2.3-.7-.3-.2-.2-.7.1-.8 1.8-.5 3.1-2 3.6-3.6-.7-.3-1.6-.6-2-1.2-.3-.4.1-.9.6-.8.6.2 1.2.4 1.7.2V7.9c0-2.9 2.1-5.1 5-5.1z"/></symbol>
+      <symbol id="i-beacons" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/><path d="M10 13.5l1.5 1.5 2.8-3"/></g></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></g></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15m-5-5 5 5-5 5"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+      <symbol id="i-flip" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9a8 8 0 0 1 14-3l2 2"/><path d="M20 4v4h-4"/><path d="M20 15a8 8 0 0 1-14 3l-2-2"/><path d="M4 20v-4h4"/></g></symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="m9 5 7 7-7 7"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- ================= FEATURE 1: ANIMATED OPENING ================= -->
+  <div class="intro" id="intro">
+    <div class="intro__veil" aria-hidden="true"></div>
+    <div class="intro__stage" aria-hidden="true">
+      <svg class="intro__bow" viewBox="0 0 160 110" focusable="false">
+        <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path pathLength="1" d="M80 44C66 30 34 10 22 24C10 38 40 56 80 44"/>
+          <path pathLength="1" d="M80 44C94 30 126 10 138 24C150 38 120 56 80 44"/>
+          <path pathLength="1" d="M80 44C62 37 42 28 31 31" opacity=".6"/>
+          <path pathLength="1" d="M80 44C98 37 118 28 129 31" opacity=".6"/>
+          <path pathLength="1" d="M76 47C70 64 60 84 48 102L56 98L60 105C68 86 76 66 80 50"/>
+          <path pathLength="1" d="M84 47C90 64 100 84 112 102L104 98L100 105C92 86 84 66 80 50"/>
+          <path pathLength="1" d="M73 41C73 35 87 35 87 41C87 49 73 49 73 41Z"/>
+        </g>
+      </svg>
+      <p class="intro__eyebrow">The World of</p>
+      <p class="intro__wordmark"><span>Nia</span><span>Clark</span></p>
+      <div class="intro__portrait">
+        <img src="assets/images/nia/nia-hero.jpg" alt="" width="900" height="1200" decoding="async">
+      </div>
+      <p class="intro__headline">Style · Beauty · Inspired Living</p>
+    </div>
+    <button class="intro__skip" type="button">Skip intro</button>
+  </div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================= NAVIGATION ================= -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="nav__brand" href="#home" aria-label="The World of Nia Clark — home">
+        <span class="nav__brand-small">The World of</span>
+        <span class="nav__brand-name">Nia Clark</span>
+      </a>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#home" data-nav>Home</a></li>
+        <li><a href="#about" data-nav>About Nia</a></li>
+        <li><a href="#boutique" data-nav>The Boutique</a></li>
+        <li><a href="#edit" data-nav>The Nia Edit</a></li>
+        <li><a href="#work" data-nav>Work With Nia</a></li>
+        <li><a href="#contact" data-nav>Contact</a></li>
+        <li><a href="#connect" data-nav>Connect</a></li>
+      </ul>
+      <a class="btn btn--small btn--primary nav__cta" href="#boutique">Boutique</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="sr-only">Open menu</span>
+        <span class="nav__toggle-lines" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <div class="mobile-menu__inner">
+      <svg class="mobile-menu__bow" aria-hidden="true"><use href="#bow"/></svg>
+      <ul class="mobile-menu__links">
+        <li><a href="#home" data-nav>Home</a></li>
+        <li><a href="#about" data-nav>About Nia</a></li>
+        <li><a href="#boutique" data-nav>The Boutique</a></li>
+        <li><a href="#edit" data-nav>The Nia Edit</a></li>
+        <li><a href="#work" data-nav>Work With Nia</a></li>
+        <li><a href="#contact" data-nav>Contact</a></li>
+        <li><a href="#connect" data-nav>Connect</a></li>
+      </ul>
+      <a class="btn btn--primary mobile-menu__cta" href="#boutique" data-nav>Discover the Boutique</a>
+      <p class="mobile-menu__note">Nia Clark is an AI virtual creator.</p>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ================= A. HOMEPAGE HERO ================= -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true">
+        <span class="glow glow--1" data-parallax="0.12"></span>
+        <span class="glow glow--2" data-parallax="-0.08"></span>
+        <svg class="hero__ribbons" viewBox="0 0 1440 900" preserveAspectRatio="none" focusable="false">
+          <path pathLength="1" d="M-40 640C240 470 430 760 730 560S1190 330 1480 470"/>
+          <path pathLength="1" d="M-40 700C260 560 470 820 760 630S1200 420 1480 540"/>
+        </svg>
+        <span class="hero__line hero__line--v"></span>
+      </div>
+
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow hero-in" style="--d:0">The World of</p>
+          <h1 class="wordmark hero-in" id="hero-title" style="--d:1">
+            <span class="wordmark__nia">Nia</span>
+            <span class="wordmark__clark">Clark</span>
+          </h1>
+          <svg class="hero__divider hero-in" style="--d:2" aria-hidden="true"><use href="#ribbon-divider"/></svg>
+          <p class="hero__headline hero-in" style="--d:3">A World of Style, Beauty &amp; Inspired&nbsp;Living.</p>
+          <p class="hero__intro hero-in" style="--d:4">
+            Step into a digital world of fashion, beauty, haircare, self-care and travel —
+            curated by Nia Clark, an AI virtual creator, and finished with a boutique of
+            elegant planners for a beautifully organised life.
+          </p>
+          <div class="hero__actions hero-in" style="--d:5">
+            <a class="btn btn--primary" href="#about"><span>Explore the World</span></a>
+            <a class="btn btn--ghost" href="#boutique"><span>Discover the Boutique</span></a>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__frame hero-in hero-in--img" style="--d:1">
+            <figure class="media media--arch hero__portrait" data-label="Hero portrait of Nia Clark">
+              <img src="assets/images/nia/nia-hero.jpg" width="900" height="1200"
+                   alt="Nia Clark, AI virtual creator, seated in a cream tailored suit in an elegant ivory and gold room"
+                   fetchpriority="high" decoding="async">
+            </figure>
+          </div>
+          <figure class="media hero__inset hero-in hero-in--img" style="--d:4" data-parallax="-0.06" data-label="Detail image of Nia Clark">
+            <img src="assets/images/nia/nia-hero-detail.jpg" width="600" height="750"
+                 alt="Nia Clark on a London street in a beret, collared shirt and tie, and a chocolate faux-fur coat" decoding="async">
+          </figure>
+          <svg class="hero__bow hero-in" style="--d:5" aria-hidden="true"><use href="#bow"/></svg>
+          <p class="hero__vertical hero-in" style="--d:6" aria-hidden="true">Style · Beauty · Inspired Living</p>
+          <p class="hero__badge hero-in" style="--d:6"><span>AI virtual creator</span></p>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#about" aria-label="Scroll to About Nia">
+        <span class="scroll-cue__line" aria-hidden="true"></span>
+        <span class="scroll-cue__text" aria-hidden="true">Scroll</span>
+      </a>
+    </section>
+
+    <!-- Ribbon marquee (section transition) -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Fashion</span><i></i><span>Beauty</span><i></i><span>Skincare</span><i></i><span>Haircare</span><i></i><span>Self-Care</span><i></i><span>Travel</span><i></i><span>Digital Creativity</span><i></i><span>Inspired Living</span><i></i>
+        <span>Fashion</span><i></i><span>Beauty</span><i></i><span>Skincare</span><i></i><span>Haircare</span><i></i><span>Self-Care</span><i></i><span>Travel</span><i></i><span>Digital Creativity</span><i></i><span>Inspired Living</span><i></i>
+      </div>
+    </div>
+
+    <!-- ================= B. ABOUT NIA ================= -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about__grid">
+        <div class="about__media">
+          <span class="about__frame" aria-hidden="true" data-parallax="0.05"></span>
+          <figure class="media about__portrait" data-reveal="mask" data-label="Editorial portrait of Nia Clark">
+            <img src="assets/images/nia/nia-about.jpg" width="900" height="1200" loading="lazy" decoding="async"
+                 alt="Studio portrait of Nia Clark, AI virtual creator, in a black blazer">
+          </figure>
+          <figure class="media about__detail" data-reveal="slide-up" data-parallax="-0.07" data-label="Lifestyle image of Nia Clark">
+            <img src="assets/images/nia/nia-about-detail.jpg" width="600" height="750" loading="lazy" decoding="async"
+                 alt="Nia Clark smiling in the snowy mountains with ski goggles">
+          </figure>
+          <p class="about__caption" data-reveal="fade">Nia — <em>a world of her own</em></p>
+        </div>
+
+        <div class="about__copy">
+          <p class="eyebrow" data-reveal="fade-up">About Nia</p>
+          <h2 class="section-title" id="about-title" data-reveal="fade-up">Meet Nia Clark</h2>
+          <svg class="divider" data-reveal="draw" aria-hidden="true"><use href="#ribbon-divider"/></svg>
+          <p class="lead" data-reveal="fade-up">
+            Nia Clark is an AI virtual creator — a digital personality whose world is devoted
+            to quiet luxury, considered style and the beauty of everyday rituals.
+          </p>
+          <p data-reveal="fade-up">
+            Through editorial imagery, curated inspiration and a boutique of thoughtfully designed
+            digital planners, The World of Nia Clark invites you to slow down, dress with intention
+            and create a life that feels as beautiful as it looks.
+          </p>
+
+          <ul class="pillars" aria-label="Nia's world explores">
+            <li data-reveal="fade-up" style="--i:0"><span class="pillars__num">01</span>Fashion &amp; personal style</li>
+            <li data-reveal="fade-up" style="--i:1"><span class="pillars__num">02</span>Beauty &amp; skincare</li>
+            <li data-reveal="fade-up" style="--i:2"><span class="pillars__num">03</span>Haircare</li>
+            <li data-reveal="fade-up" style="--i:3"><span class="pillars__num">04</span>Self-care &amp; wellness</li>
+            <li data-reveal="fade-up" style="--i:4"><span class="pillars__num">05</span>Lifestyle inspiration</li>
+            <li data-reveal="fade-up" style="--i:5"><span class="pillars__num">06</span>Travel</li>
+            <li data-reveal="fade-up" style="--i:6"><span class="pillars__num">07</span>Digital creativity</li>
+          </ul>
+
+          <aside class="disclosure" data-reveal="fade-up" aria-label="About this creator">
+            <svg class="disclosure__bow" aria-hidden="true"><use href="#bow"/></svg>
+            <p>Nia Clark is an AI virtual creator sharing digital lifestyle, fashion and beauty inspiration.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= C. THE DIGITAL BOUTIQUE ================= -->
+    <section class="section boutique" id="boutique" aria-labelledby="boutique-title">
+      <div class="boutique__bg" aria-hidden="true" data-parallax="0.06"></div>
+      <div class="container">
+        <header class="section-head section-head--center">
+          <p class="eyebrow" data-reveal="fade-up">The Digital Boutique</p>
+          <h2 class="section-title" id="boutique-title" data-reveal="fade-up">Planners for a Beautifully Organised&nbsp;Life</h2>
+          <svg class="divider divider--center" data-reveal="draw" aria-hidden="true"><use href="#ribbon-divider"/></svg>
+          <p class="section-intro" data-reveal="fade-up">
+            Twelve elegant digital planners, guides and journals — and three curated collections —
+            for style, beauty, wellbeing and everyday organisation.
+          </p>
+        </header>
+
+        <div class="filters" data-reveal="fade-up" role="group" aria-label="Filter the boutique by category" id="boutique-filters"></div>
+        <p class="boutique__currency" data-reveal="fade-up">All prices in USD (US dollars)</p>
+        <p class="sr-only" aria-live="polite" id="boutique-status"></p>
+
+        <div class="product-grid" id="product-grid">
+          <noscript><p class="noscript-note">Please enable JavaScript to browse the boutique.</p></noscript>
+        </div>
+
+        <p class="boutique__beacons" data-reveal="fade-up">
+          <svg aria-hidden="true"><use href="#i-beacons"/></svg>
+          <span><strong>All prices in USD.</strong> Digital PDF products. Secure checkout and delivery are handled by Beacons.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= THE NIA EDIT ================= -->
+    <section class="section edit" id="edit" aria-labelledby="edit-title">
+      <div class="container">
+        <header class="section-head edit__head">
+          <div>
+            <p class="eyebrow" data-reveal="fade-up">Lifestyle &amp; Finds</p>
+            <h2 class="section-title section-title--xl" id="edit-title" data-reveal="fade-up">The Nia&nbsp;Edit</h2>
+          </div>
+          <p class="section-intro" data-reveal="fade-up">
+            An editorial journal of the things that shape Nia's world — fashion, beauty,
+            skincare, haircare, everyday finds, travel and inspired living.
+          </p>
+        </header>
+
+        <div class="edit-tabs" id="edit-tabs" role="group" aria-label="Filter the Nia Edit by category" data-reveal="fade-up"></div>
+        <p class="sr-only" aria-live="polite" id="edit-status"></p>
+        <div class="edit-grid" id="edit-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= WORK WITH NIA ================= -->
+    <section class="section work" id="work" aria-labelledby="work-title">
+      <div class="work__texture" aria-hidden="true"></div>
+      <div class="container work__grid">
+        <div class="work__copy">
+          <p class="eyebrow eyebrow--light" data-reveal="fade-up">Work With Nia</p>
+          <h2 class="section-title work__title" id="work-title" data-reveal="fade-up">
+            Let’s create something <em>beautiful.</em>
+          </h2>
+          <p class="work__intro" data-reveal="fade-up">
+            The World of Nia Clark welcomes thoughtful collaborations with brands and
+            businesses in fashion, beauty and lifestyle. If your vision is elegant,
+            intentional and creatively driven, we would love to hear from you.
+          </p>
+          <ul class="work__list">
+            <li data-reveal="fade-up" style="--i:0">Brand partnerships</li>
+            <li data-reveal="fade-up" style="--i:1">Sponsored content</li>
+            <li data-reveal="fade-up" style="--i:2">Digital campaigns</li>
+            <li data-reveal="fade-up" style="--i:3">Fashion &amp; beauty collaborations</li>
+            <li data-reveal="fade-up" style="--i:4">Creative content projects</li>
+          </ul>
+          <div class="work__cta" data-reveal="fade-up">
+            <div class="work__actions">
+              <a class="btn btn--gold" href="#contact"><svg aria-hidden="true"><use href="#i-mail"/></svg><span>Start an enquiry</span></a>
+              <span data-email-cta></span>
+            </div>
+            <p class="work__note">All collaborations feature Nia Clark as a clearly disclosed AI virtual creator.</p>
+          </div>
+        </div>
+        <div class="work__media">
+          <figure class="media media--arch work__portrait" data-reveal="mask" data-label="Campaign image of Nia Clark">
+            <img src="assets/images/nia/nia-work.jpg" width="900" height="1125" loading="lazy" decoding="async"
+                 alt="Nia Clark outside a boutique in a black blazer, adjusting her sunglasses">
+          </figure>
+          <svg class="work__bow" aria-hidden="true" data-parallax="-0.1"><use href="#bow"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT (form) ================= -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact__grid">
+        <div class="contact__copy">
+          <p class="eyebrow" data-reveal="fade-up">Contact</p>
+          <h2 class="section-title" id="contact-title" data-reveal="fade-up">Send Nia a <em>message.</em></h2>
+          <svg class="divider" data-reveal="draw" aria-hidden="true"><use href="#ribbon-divider"/></svg>
+          <p class="contact__intro" data-reveal="fade-up">
+            Brand collaborations, sponsored content, partnerships or a simple hello.
+            Share a few details and your message goes straight to Nia Clark’s
+            collaboration inbox.
+          </p>
+          <div class="contact__alt" data-reveal="fade-up">
+            <p class="contact__alt-label">Prefer email?</p>
+            <span data-email-link></span>
+          </div>
+          <p class="contact__privacy" data-reveal="fade-up">
+            Messages are delivered by FormSubmit (formsubmit.co), a form-to-email
+            service. Please don’t include passwords or payment details.
+          </p>
+          <svg class="contact__bow" aria-hidden="true" data-parallax="-0.08"><use href="#bow"/></svg>
+        </div>
+
+        <div class="contact__panel" data-reveal="slide-left">
+          <form class="cform" id="contact-form" novalidate>
+            <div class="cform__grid">
+              <div class="field">
+                <label for="cf-name">Full name <span class="field__req" aria-hidden="true">*</span></label>
+                <input id="cf-name" name="name" type="text" autocomplete="name" maxlength="120" required aria-describedby="cf-name-err">
+                <p class="field__error" id="cf-name-err"></p>
+              </div>
+              <div class="field">
+                <label for="cf-email">Email address <span class="field__req" aria-hidden="true">*</span></label>
+                <input id="cf-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="160" required aria-describedby="cf-email-err">
+                <p class="field__error" id="cf-email-err"></p>
+              </div>
+              <div class="field">
+                <label for="cf-company">Brand or company <span class="field__opt">(optional)</span></label>
+                <input id="cf-company" name="company" type="text" autocomplete="organization" maxlength="120">
+              </div>
+              <div class="field">
+                <label for="cf-type">Enquiry type <span class="field__req" aria-hidden="true">*</span></label>
+                <div class="field__select">
+                  <select id="cf-type" name="enquiry" required aria-describedby="cf-type-err">
+                    <option value="">Please choose…</option>
+                  </select>
+                  <svg aria-hidden="true"><use href="#i-chevron"/></svg>
+                </div>
+                <p class="field__error" id="cf-type-err"></p>
+              </div>
+              <div class="field field--full">
+                <label for="cf-message">Message <span class="field__req" aria-hidden="true">*</span></label>
+                <textarea id="cf-message" name="message" rows="6" maxlength="3000" required aria-describedby="cf-message-err cf-message-count"></textarea>
+                <div class="field__foot">
+                  <p class="field__error" id="cf-message-err"></p>
+                  <p class="field__count" id="cf-message-count" aria-live="off">0 / 3000</p>
+                </div>
+              </div>
+            </div>
+            <!-- Spam protection: real visitors never see or fill this field. -->
+            <div class="cform__hp" aria-hidden="true">
+              <label for="cf-website">Leave this field empty</label>
+              <input id="cf-website" name="_honey" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="cform__foot">
+              <p class="cform__required"><span aria-hidden="true">*</span> Required fields</p>
+              <button class="btn btn--gold cform__submit" type="submit">
+                <span class="cform__spinner" aria-hidden="true"></span>
+                <span class="cform__label">Send message</span>
+                <svg aria-hidden="true"><use href="#i-arrow"/></svg>
+              </button>
+            </div>
+            <div class="cform__status" id="cf-status" role="status" aria-live="polite" tabindex="-1"></div>
+          </form>
+
+          <div class="cform-done" id="cf-done" hidden tabindex="-1">
+            <svg class="cform-done__bow" aria-hidden="true"><use href="#bow"/></svg>
+            <h3 class="cform-done__title">Thank you — your message has been sent.</h3>
+            <p class="cform-done__text" id="cf-done-text">It has been sent to Nia Clark’s collaboration inbox. Any reply will go to the email address you entered.</p>
+            <button class="btn btn--ghost" type="button" id="cf-again">Send another message</button>
+          </div>
+
+          <div class="cform-off" id="cf-off" hidden>
+            <p>The contact form is not set up yet. Please use the email link instead.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONNECT WITH NIA ================= -->
+    <section class="section connect" id="connect" aria-labelledby="connect-title">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <figure class="media connect__avatar" data-reveal="scale" data-label="Nia Clark">
+            <img src="assets/images/nia/nia-connect.jpg" width="400" height="400" loading="lazy" decoding="async"
+                 alt="Portrait of Nia Clark smiling">
+          </figure>
+          <p class="eyebrow" data-reveal="fade-up">Connect</p>
+          <h2 class="section-title" id="connect-title" data-reveal="fade-up">Connect With Nia</h2>
+          <svg class="divider divider--center" data-reveal="draw" aria-hidden="true"><use href="#ribbon-divider"/></svg>
+          <p class="section-intro" data-reveal="fade-up">Follow along for daily style, beauty and lifestyle inspiration.</p>
+        </header>
+        <ul class="social-grid" id="social-grid"></ul>
+        <div class="connect__more" id="connect-more"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <svg class="footer__bow" aria-hidden="true"><use href="#bow"/></svg>
+        <p class="footer__name">The World of Nia&nbsp;Clark</p>
+        <p class="footer__tagline">“Style, beauty and inspired living.”</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer">
+        <p class="footer__heading">Explore</p>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Nia</a></li>
+          <li><a href="#boutique">The Boutique</a></li>
+          <li><a href="#edit">The Nia Edit</a></li>
+          <li><a href="#work">Work With Nia</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#connect">Connect</a></li>
+        </ul>
+      </nav>
+      <div class="footer__social">
+        <p class="footer__heading">Follow</p>
+        <ul class="footer__icons" id="footer-social"></ul>
+        <ul class="footer__links" id="footer-links"></ul>
+      </div>
+    </div>
+    <div class="container footer__base">
+      <p class="footer__disclosure">Nia Clark is an AI virtual creator sharing digital lifestyle, fashion and beauty inspiration. Nia is not a real person.</p>
+      <p>© <span id="year">2026</span> The World of Nia Clark. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ================= PRODUCT PREVIEW POPUP ================= -->
+  <dialog class="pdialog" id="product-dialog" aria-labelledby="pd-title">
+    <div class="pdialog__panel">
+      <button class="pdialog__close" type="button" data-close>
+        <svg aria-hidden="true"><use href="#i-close"/></svg><span class="sr-only">Close preview</span>
+      </button>
+      <div class="pdialog__gallery">
+        <div class="pdialog__stage">
+          <figure class="media pdialog__main" data-label="Product image">
+            <img src="" alt="" width="1000" height="1250" id="pd-main">
+          </figure>
+          <button class="pdialog__nav pdialog__nav--prev" type="button" data-step="-1"><svg aria-hidden="true"><use href="#i-chevron"/></svg><span class="sr-only">Previous image</span></button>
+          <button class="pdialog__nav pdialog__nav--next" type="button" data-step="1"><svg aria-hidden="true"><use href="#i-chevron"/></svg><span class="sr-only">Next image</span></button>
+          <p class="pdialog__count" id="pd-count" aria-live="polite"></p>
+        </div>
+        <div class="pdialog__thumbs" id="pd-thumbs" role="group" aria-label="Product images"></div>
+      </div>
+      <div class="pdialog__info">
+        <p class="eyebrow" id="pd-cats"></p>
+        <h2 class="pdialog__title" id="pd-title"></h2>
+        <p class="pdialog__tagline" id="pd-tagline"></p>
+        <p class="pdialog__price" id="pd-price"></p>
+        <p class="pdialog__format" id="pd-format"></p>
+        <svg class="divider" aria-hidden="true"><use href="#ribbon-divider"/></svg>
+        <p class="pdialog__desc" id="pd-desc"></p>
+        <div id="pd-details"></div>
+        <div class="pdialog__buy" id="pd-buy"></div>
+        <p class="pdialog__note">
+          <svg aria-hidden="true"><use href="#i-beacons"/></svg>
+          Price in USD. Digital PDF. Checkout and delivery are handled securely by Beacons.
+        </p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Setup checklist (only shown when showSetupHints is true in config.js) -->
+  <div class="setup" id="setup" hidden></div>
+
+  <!-- Content (edit these) -->
+  <script src="config.js" defer></script>
+  <script src="products.js" defer></script>
+  <script src="edit-content.js" defer></script>
+  <!-- Site behaviour -->
+  <script src="js/utils.js" defer></script>
+  <script src="js/boutique.js" defer></script>
+  <script src="js/site.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</body>
+</html>

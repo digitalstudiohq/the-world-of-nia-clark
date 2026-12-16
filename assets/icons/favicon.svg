@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#694B3C"/>
+  <rect x="4.5" y="4.5" width="55" height="55" rx="10.5" fill="none" stroke="#C6A36B" stroke-width="1.2"/>
+  <text x="32" y="44" text-anchor="middle" font-family="'Cormorant Garamond', Garamond, 'Times New Roman', serif" font-size="34" font-weight="400" fill="#F3EDE4" letter-spacing="1">NC</text>
+  <g fill="none" stroke="#C6A36B" stroke-width="1.4" stroke-linecap="round" transform="translate(23 6) scale(.11)">
+    <path d="M80 44C66 30 34 10 22 24C10 38 40 56 80 44"/>
+    <path d="M80 44C94 30 126 10 138 24C150 38 120 56 80 44"/>
+  </g>
+</svg>
