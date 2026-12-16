@@ -359,7 +359,7 @@
       </div>
     </section>
 
-    <!-- ================= CONTACT (form) ================= -->
+    <!-- ================= CONTACT (custom form, delivered by Web3Forms) ================= -->
     <section class="section contact" id="contact" aria-labelledby="contact-title">
       <div class="container contact__grid">
         <div class="contact__copy">
@@ -376,52 +376,56 @@
             <span data-email-link></span>
           </div>
           <p class="contact__privacy" data-reveal="fade-up">
-            Messages are delivered by FormSubmit (formsubmit.co), a form-to-email
+            Messages are delivered by Web3Forms (web3forms.com), a form-to-email
             service. Please don’t include passwords or payment details.
           </p>
           <svg class="contact__bow" aria-hidden="true" data-parallax="-0.08"><use href="#bow"/></svg>
         </div>
 
         <div class="contact__panel" data-reveal="slide-left">
+          <!-- The form is sent by js/contact.js to Web3Forms. The Web3Forms
+               access key goes in config.js (contactForm.accessKey), not here. -->
           <form class="cform" id="contact-form" novalidate>
             <div class="cform__grid">
               <div class="field">
                 <label for="cf-name">Full name <span class="field__req" aria-hidden="true">*</span></label>
-                <input id="cf-name" name="name" type="text" autocomplete="name" maxlength="120" required aria-describedby="cf-name-err">
+                <input id="cf-name" name="name" type="text" autocomplete="name" maxlength="120" required placeholder="Your full name" aria-describedby="cf-name-err">
                 <p class="field__error" id="cf-name-err"></p>
               </div>
               <div class="field">
                 <label for="cf-email">Email address <span class="field__req" aria-hidden="true">*</span></label>
-                <input id="cf-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="160" required aria-describedby="cf-email-err">
+                <input id="cf-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="160" required placeholder="name@example.com" aria-describedby="cf-email-err">
                 <p class="field__error" id="cf-email-err"></p>
               </div>
-              <div class="field">
-                <label for="cf-company">Brand or company <span class="field__opt">(optional)</span></label>
-                <input id="cf-company" name="company" type="text" autocomplete="organization" maxlength="120">
-              </div>
-              <div class="field">
-                <label for="cf-type">Enquiry type <span class="field__req" aria-hidden="true">*</span></label>
+              <div class="field field--full">
+                <label for="cf-type">Subject / Enquiry type <span class="field__req" aria-hidden="true">*</span></label>
                 <div class="field__select">
-                  <select id="cf-type" name="enquiry" required aria-describedby="cf-type-err">
+                  <select id="cf-type" name="enquiry_type" required aria-describedby="cf-type-err">
                     <option value="">Please choose…</option>
+                    <option>Brand Partnership</option>
+                    <option>Collaboration</option>
+                    <option>Business Enquiry</option>
+                    <option>Press / Media</option>
+                    <option>General Question</option>
+                    <option>Other</option>
                   </select>
                   <svg aria-hidden="true"><use href="#i-chevron"/></svg>
                 </div>
                 <p class="field__error" id="cf-type-err"></p>
               </div>
               <div class="field field--full">
-                <label for="cf-message">Message <span class="field__req" aria-hidden="true">*</span></label>
-                <textarea id="cf-message" name="message" rows="6" maxlength="3000" required aria-describedby="cf-message-err cf-message-count"></textarea>
+                <label for="cf-message">Your message <span class="field__req" aria-hidden="true">*</span></label>
+                <textarea id="cf-message" name="message" rows="6" maxlength="3000" required placeholder="Tell Nia’s team about your enquiry…" aria-describedby="cf-message-err cf-message-count"></textarea>
                 <div class="field__foot">
                   <p class="field__error" id="cf-message-err"></p>
                   <p class="field__count" id="cf-message-count" aria-live="off">0 / 3000</p>
                 </div>
               </div>
             </div>
-            <!-- Spam protection: real visitors never see or fill this field. -->
+            <!-- Spam protection (Web3Forms "botcheck"): real visitors never see or tick this. -->
             <div class="cform__hp" aria-hidden="true">
-              <label for="cf-website">Leave this field empty</label>
-              <input id="cf-website" name="_honey" type="text" tabindex="-1" autocomplete="off">
+              <label for="cf-botcheck">Leave this box unticked</label>
+              <input id="cf-botcheck" name="botcheck" type="checkbox" tabindex="-1" autocomplete="off">
             </div>
             <div class="cform__foot">
               <p class="cform__required"><span aria-hidden="true">*</span> Required fields</p>
@@ -436,13 +440,9 @@
 
           <div class="cform-done" id="cf-done" hidden tabindex="-1">
             <svg class="cform-done__bow" aria-hidden="true"><use href="#bow"/></svg>
-            <h3 class="cform-done__title">Thank you — your message has been sent.</h3>
-            <p class="cform-done__text" id="cf-done-text">It has been sent to Nia Clark’s collaboration inbox. Any reply will go to the email address you entered.</p>
+            <h3 class="cform-done__title">Thank you for reaching out.</h3>
+            <p class="cform-done__text" id="cf-done-text">Your message has been received. Nia’s team will review your enquiry and get back to you as soon as possible.</p>
             <button class="btn btn--ghost" type="button" id="cf-again">Send another message</button>
-          </div>
-
-          <div class="cform-off" id="cf-off" hidden>
-            <p>The contact form is not set up yet. Please use the email link instead.</p>
           </div>
         </div>
       </div>

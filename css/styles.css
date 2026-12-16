@@ -751,7 +751,7 @@ a.social-tile:hover .social-tile__handle, a.social-tile:focus-visible .social-ti
 .btn--on-dark::before { background: var(--cream); }
 .btn--on-dark:hover, .btn--on-dark:focus-visible { color: var(--chocolate-deep); border-color: var(--cream); }
 
-/* ---------- Contact (form) ---------- */
+/* ---------- Contact (custom form, delivered by Web3Forms) ---------- */
 .contact {
   position: relative;
   background:
@@ -808,6 +808,10 @@ a.social-tile:hover .social-tile__handle, a.social-tile:focus-visible .social-ti
   -webkit-appearance: none; appearance: none;
 }
 .field textarea { min-height: 160px; resize: vertical; line-height: 1.6; }
+.field input::placeholder, .field textarea::placeholder { color: var(--taupe); opacity: .8; font-weight: 300; }
+.field select:invalid { color: rgba(105, 75, 60, .7); }
+.field select option { color: var(--chocolate-deep); }
+.field input[readonly], .field textarea[readonly], .field select:disabled { background: var(--cream); cursor: progress; }
 .field input:hover, .field select:hover, .field textarea:hover { border-color: var(--taupe); }
 .field input:focus, .field select:focus, .field textarea:focus {
   outline: none; border-color: var(--gold); box-shadow: 0 0 0 4px rgba(198, 163, 107, .22);
@@ -846,6 +850,9 @@ a.social-tile:hover .social-tile__handle, a.social-tile:focus-visible .social-ti
 .cform__status--error { background: #FBF1EE; border: 1px solid rgba(164, 81, 63, .35); color: #6E3226; }
 .cform__status-title { font-weight: 500; color: #7E3628; }
 .cform__status p + p { margin-top: 6px; }
+.cform__status-actions { margin-top: 14px !important; }
+.cform__retry { min-height: 44px; padding: 10px 26px; }
+.cform__status-alt { margin-top: 12px !important; }
 .cform__status-alt a { color: var(--chocolate-deep); font-weight: 500; }
 .cform__status-alt span { color: #6E3226; }
 
@@ -854,7 +861,6 @@ a.social-tile:hover .social-tile__handle, a.social-tile:focus-visible .social-ti
 .cform-done__title { font-family: var(--serif); font-weight: 400; font-size: clamp(1.7rem, 3vw, 2.3rem); line-height: 1.15; color: var(--chocolate-deep); }
 .cform-done__text { margin: 14px auto 28px; max-width: 42ch; color: var(--ink-soft); }
 @keyframes doneIn { from { opacity: 0; transform: translateY(18px) scale(.98); } to { opacity: 1; transform: none; } }
-.cform-off p { color: var(--ink-soft); }
 
 .connect__email { flex-basis: 100%; text-align: center; margin-top: 8px; font-size: .88rem; color: var(--ink-soft); }
 .connect__email a { color: var(--chocolate-deep); }
